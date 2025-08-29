@@ -1,0 +1,25 @@
+{
+  "plants": [
+    {
+      "id": "1",
+      "name": "Aloe Vera",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Aloe_vera_flower.JPG",
+      "price": 1200,
+      "soldOut": false
+    },
+    {
+      "id": "2",
+      "name": "Snake Plant",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Sansevieria_trifasciata.jpg",
+      "price": 900,
+      "soldOut": false
+    },
+    {
+      "id": "3",
+      "name": "Peace Lily",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Spathiphyllum_cochlearispathum_RTBG.jpg",
+      "price": 1500,
+      "soldOut": true
+    }
+  ]
+}
